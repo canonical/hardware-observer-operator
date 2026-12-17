@@ -16,7 +16,7 @@ dependencies = [
 package = false
 
 [tool.uv.sources]
-prometheus-hardware-exporter = {git = "https://github.com/canonical/prometheus-hardware-exporter.git", tag = "v1.2.1"}
+prometheus-hardware-exporter = {git = "https://github.com/canonical/prometheus-hardware-exporter.git", tag = "v1.2.2"}
 
 [dependency-groups]
 reformat = [
